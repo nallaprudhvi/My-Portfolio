@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prudhvi Nalla | Frontend Developer</title>
+  <meta name="description" content="Portfolio of Prudhvi Nalla, a Frontend Developer with a background in Artificial Intelligence and Machine Learning." />
+  <meta name="theme-color" content="#050a07" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== SVG icon sprite ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+      <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+      <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="brand" aria-label="Prudhvi Nalla, home">
+        <span class="brand-mark">PN</span>
+        <span class="brand-name">Prudhvi Nalla</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Available for opportunities</p>
+          <h1 id="hero-title" class="hero-title reveal">
+            Hi, I'm <span class="accent">Prudhvi Nalla</span>
+          </h1>
+          <p class="hero-role reveal">Frontend Developer</p>
+          <p class="hero-intro reveal">
+            I'm a Frontend Developer with a background in Artificial Intelligence and Machine Learning.
+            I enjoy building user-friendly applications and solving real-world problems using programming and modern web technologies.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="assets/resume/Nalla_prudhvi_resume.pdf" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg> View Resume
+            </a>
+            <a class="btn btn-outline" href="assets/resume/Nalla_prudhvi_resume.pdf" download="Prudhvi_Nalla_CV.pdf">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download CV
+            </a>
+            <a class="btn btn-ghost" href="#projects">
+              Explore Projects <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-meta reveal">
+            <ul class="socials" aria-label="Social links">
+              <li><a class="social" href="https://www.linkedin.com/in/prudhvi-nalla-6b0941288/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+              <li><a class="social" href="https://github.com/nallaprudhvi" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+            </ul>
+            <p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Tiruvuru, Andhra Pradesh</p>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-frame">
+            <div class="avatar-ring" aria-hidden="true"></div>
+            <div class="avatar" id="avatar">
+              <span class="avatar-initials" aria-hidden="true">PN</span>
+              <!-- Add your photo at assets/images/profile.jpg — it will appear automatically -->
+              <img id="profileImg" src="assets/images/profile.jpg" alt="Portrait of Prudhvi Nalla" width="420" height="320" decoding="async" />
+            </div>
+            <div class="float-chip chip-a" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg> Frontend</div>
+            <div class="float-chip chip-b" aria-hidden="true"><svg class="icon"><use href="#i-cpu"/></svg> AI &amp; ML</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">About Me</p>
+          <h2 id="about-title" class="section-title">Building useful things at the intersection of <span class="accent">web</span> and <span class="accent">AI</span></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a final-year Artificial Intelligence and Machine Learning student with working knowledge of
+              Python, SQL, DBMS, HTML and CSS. My focus is on developing efficient, user-friendly software
+              that turns real problems into practical solutions.
+            </p>
+            <p>
+              I bring strong problem-solving and analytical skills to everything I build, and I'm comfortable with
+              application development, programming fundamentals, and version control with Git and GitHub.
+              My project work spans machine learning models, interactive dashboards, and web-based interfaces,
+              and my internships gave me hands-on experience with SQL databases and PHP/MySQL web applications.
+            </p>
+            <p>
+              I'm looking to grow as a frontend developer, combining clean interface design with the analytical
+              mindset from my AI and ML background.
+            </p>
+
+            <ul class="quick-facts">
+              <li><span class="fact-num">4</span><span class="fact-label">Projects</span></li>
+              <li><span class="fact-num">2</span><span class="fact-label">Internships</span></li>
+              <li><span class="fact-num">3</span><span class="fact-label">Certifications</span></li>
+            </ul>
+          </div>
+
+          <aside class="about-cards">
+            <article class="card info-card reveal">
+              <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-grad"/></svg></div>
+              <div>
+                <h3>Education</h3>
+                <p class="strong">B.Tech – Artificial Intelligence and Machine Learning</p>
+                <p>Veltech University, Chennai</p>
+                <p class="muted"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-calendar"/></svg> August 2022 – May 2026</p>
+              </div>
+            </article>
+
+            <article class="card info-card reveal">
+              <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></div>
+              <div>
+                <h3>Languages</h3>
+                <p>Telugu (Native)</p>
+                <p>English (Fluent)</p>
+              </div>
+            </article>
+
+            <article class="card info-card reveal">
+              <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div>
+              <div>
+                <h3>Location</h3>
+                <p>Tiruvuru, Andhra Pradesh, India</p>
+              </div>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Technical Skills</p>
+          <h2 id="skills-title" class="section-title">Tools and technologies I work with</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal" tabindex="0">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></div>
+            <h3>Programming</h3>
+            <ul class="tags">
+              <li>Python</li><li>HTML</li><li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal" tabindex="0">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg></div>
+            <h3>Core Skills</h3>
+            <ul class="tags">
+              <li>DBMS</li><li>Data Structures</li><li>Algorithms</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal" tabindex="0">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-tool"/></svg></div>
+            <h3>Tools</h3>
+            <ul class="tags">
+              <li>Git</li><li>GitHub</li><li>Microsoft Excel</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal" tabindex="0">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></div>
+            <h3>Project Technologies</h3>
+            <ul class="tags">
+              <li>CNN</li><li>Multi-Head Self-Attention (MHSA)</li><li>Scikit-learn</li><li>Random Forest</li><li>Streamlit</li><li>IoT Sensors</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Projects</p>
+          <h2 id="projects-title" class="section-title">Selected <span class="accent">work</span></h2>
+        </header>
+
+        <div class="projects">
+          <!-- Project 1 -->
+          <article class="card project-card reveal" data-project="phishing">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 300" class="illus" role="img">
+                <defs>
+                  <linearGradient id="pg1" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#a3e635" stop-opacity=".25"/>
+                    <stop offset="1" stop-color="#16a34a" stop-opacity=".05"/>
+                  </linearGradient>
+                </defs>
+                <rect x="30" y="30" width="420" height="240" rx="16" fill="url(#pg1)" stroke="#a3e635" stroke-opacity=".35"/>
+                <rect x="30" y="30" width="420" height="40" rx="16" fill="#a3e635" fill-opacity=".12"/>
+                <circle cx="54" cy="50" r="5" fill="#a3e635" fill-opacity=".6"/>
+                <circle cx="72" cy="50" r="5" fill="#a3e635" fill-opacity=".4"/>
+                <circle cx="90" cy="50" r="5" fill="#a3e635" fill-opacity=".25"/>
+                <rect x="120" y="40" width="300" height="20" rx="10" fill="#050a07" stroke="#a3e635" stroke-opacity=".3"/>
+                <text x="136" y="54" font-size="11" fill="#a3e635" font-family="monospace">https://example-url.com/login</text>
+                <path d="M240 98l56 20v40c0 34-24 56-56 70-32-14-56-36-56-70v-40z" fill="#a3e635" fill-opacity=".15" stroke="#a3e635" stroke-width="2.5"/>
+                <path d="M214 160l20 20 36-40" fill="none" stroke="#a3e635" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="60" y="222" width="110" height="28" rx="14" fill="#a3e635" fill-opacity=".15" stroke="#a3e635" stroke-opacity=".5"/>
+                <text x="115" y="241" font-size="12" fill="#a3e635" text-anchor="middle" font-family="sans-serif" font-weight="700">SAFE</text>
+                <rect x="310" y="222" width="110" height="28" rx="14" fill="#ef4444" fill-opacity=".12" stroke="#ef4444" stroke-opacity=".5"/>
+                <text x="365" y="241" font-size="12" fill="#f87171" text-anchor="middle" font-family="sans-serif" font-weight="700">MALICIOUS</text>
+              </svg>
+              <span class="accuracy-badge">98.3% accuracy</span>
+            </div>
+
+            <div class="project-body">
+              <p class="project-index">01</p>
+              <h3 class="project-title">Phishing Detection Using Machine Learning</h3>
+              <ul class="project-points">
+                <li>Developed a machine-learning-based phishing URL detection system using CNN and Multi-Head Self-Attention (MHSA).</li>
+                <li>Achieved 98.3% classification accuracy.</li>
+                <li>Built a web-based interface to classify URLs as safe or malicious.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Python</li><li>CNN</li><li>MHSA</li><li>Scikit-learn</li><li>Machine Learning</li>
+              </ul>
+              <div class="project-links" data-links></div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reverse reveal" data-project="cattle">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 300" class="illus" role="img">
+                <defs>
+                  <linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#a3e635" stop-opacity=".25"/>
+                    <stop offset="1" stop-color="#16a34a" stop-opacity=".05"/>
+                  </linearGradient>
+                </defs>
+                <rect x="30" y="30" width="420" height="240" rx="16" fill="url(#pg2)" stroke="#a3e635" stroke-opacity=".35"/>
+                <rect x="52" y="52" width="120" height="64" rx="10" fill="#050a07" stroke="#a3e635" stroke-opacity=".3"/>
+                <text x="66" y="74" font-size="10" fill="#9ca3af" font-family="sans-serif">Temperature</text>
+                <text x="66" y="100" font-size="20" fill="#a3e635" font-family="sans-serif" font-weight="800">Sensor</text>
+                <rect x="186" y="52" width="120" height="64" rx="10" fill="#050a07" stroke="#a3e635" stroke-opacity=".3"/>
+                <text x="200" y="74" font-size="10" fill="#9ca3af" font-family="sans-serif">Model</text>
+                <text x="200" y="100" font-size="17" fill="#a3e635" font-family="sans-serif" font-weight="800">Random Forest</text>
+                <rect x="320" y="52" width="110" height="64" rx="10" fill="#050a07" stroke="#a3e635" stroke-opacity=".3"/>
+                <text x="334" y="74" font-size="10" fill="#9ca3af" font-family="sans-serif">Status</text>
+                <text x="334" y="100" font-size="17" fill="#a3e635" font-family="sans-serif" font-weight="800">Health</text>
+                <rect x="52" y="132" width="378" height="92" rx="10" fill="#050a07" stroke="#a3e635" stroke-opacity=".25"/>
+                <polyline points="66,196 110,196 128,160 148,208 168,148 192,200 220,196 256,196 276,170 296,204 322,176 350,196 416,196" fill="none" stroke="#a3e635" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <g font-family="sans-serif" font-size="11" font-weight="700">
+                  <rect x="52" y="236" width="78" height="22" rx="11" fill="#a3e635" fill-opacity=".14" stroke="#a3e635" stroke-opacity=".4"/>
+                  <text x="91" y="251" fill="#a3e635" text-anchor="middle">Fever</text>
+                  <rect x="140" y="236" width="104" height="22" rx="11" fill="#a3e635" fill-opacity=".14" stroke="#a3e635" stroke-opacity=".4"/>
+                  <text x="192" y="251" fill="#a3e635" text-anchor="middle">Heat Stress</text>
+                  <rect x="254" y="236" width="150" height="22" rx="11" fill="#a3e635" fill-opacity=".14" stroke="#a3e635" stroke-opacity=".4"/>
+                  <text x="329" y="251" fill="#a3e635" text-anchor="middle">Respiratory Infection</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <p class="project-index">02</p>
+              <h3 class="project-title">Edge AI-Based Cattle Health Detection System</h3>
+              <ul class="project-points">
+                <li>Developed an AI-powered cattle health monitoring system using real-time sensor data and a Random Forest model.</li>
+                <li>Identified health conditions such as Fever, Heat Stress and Respiratory Infection.</li>
+                <li>Created an interactive Streamlit dashboard.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Python</li><li>Scikit-learn</li><li>Random Forest</li><li>IoT Sensors</li><li>Streamlit</li>
+              </ul>
+              <div class="project-links" data-links></div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card reveal" data-project="placement">
+            <div class="project-visual" aria-hidden="true">
+              <svg viewBox="0 0 480 300" class="illus">
+                <rect x="36" y="34" width="408" height="232" rx="16" fill="#0a140e" stroke="#a3e635" stroke-opacity=".35"/>
+                <rect x="36" y="34" width="408" height="42" rx="16" fill="#a3e635" fill-opacity=".12"/>
+                <circle cx="58" cy="55" r="5" fill="#a3e635" fill-opacity=".7"/>
+                <circle cx="76" cy="55" r="5" fill="#a3e635" fill-opacity=".45"/>
+                <rect x="56" y="96" width="112" height="145" rx="10" fill="#102019" stroke="#a3e635" stroke-opacity=".25"/>
+                <rect x="72" y="112" width="78" height="10" rx="5" fill="#a3e635" fill-opacity=".65"/>
+                <rect x="72" y="137" width="62" height="7" rx="3.5" fill="#93a69a" fill-opacity=".5"/>
+                <rect x="72" y="155" width="72" height="7" rx="3.5" fill="#93a69a" fill-opacity=".35"/>
+                <rect x="72" y="181" width="78" height="35" rx="8" fill="#a3e635" fill-opacity=".13" stroke="#a3e635" stroke-opacity=".4"/>
+                <text x="111" y="203" font-size="12" fill="#a3e635" text-anchor="middle" font-family="sans-serif" font-weight="700">Practice</text>
+                <rect x="186" y="96" width="238" height="145" rx="10" fill="#102019" stroke="#a3e635" stroke-opacity=".25"/>
+                <text x="208" y="123" font-size="13" fill="#a3e635" font-family="sans-serif" font-weight="700">QUIZ QUESTION</text>
+                <rect x="208" y="140" width="190" height="10" rx="5" fill="#93a69a" fill-opacity=".45"/>
+                <rect x="208" y="162" width="190" height="22" rx="7" fill="#a3e635" fill-opacity=".16" stroke="#a3e635" stroke-opacity=".4"/>
+                <circle cx="222" cy="173" r="5" fill="#a3e635"/>
+                <rect x="208" y="194" width="190" height="22" rx="7" fill="#050a07" stroke="#a3e635" stroke-opacity=".2"/>
+                <circle cx="222" cy="205" r="5" fill="none" stroke="#93a69a" stroke-opacity=".6"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-index">03</p>
+              <h3 class="project-title">Placement Preparation Portal</h3>
+              <ul class="project-points">
+                <li>Built a portal for practicing company- and difficulty-based interview questions.</li>
+                <li>Includes quiz feedback, explanations, and quiz history and review.</li>
+                <li>Provides role-based dashboards for learners and administrators.</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies used">
+                <li>PHP</li><li>MySQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+              </ul>
+              <div class="project-links" data-links></div>
+            </div>
+          </article>
+
+          <details class="projects-more reveal">
+            <summary class="btn btn-ghost projects-more-toggle">
+              <span class="projects-more-label">View more projects</span>
+              <span class="projects-fewer-label">Show fewer projects</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </summary>
+            <div class="projects-more-content">
+              <!-- Project 4 -->
+              <article class="card project-card reverse reveal" data-project="crud">
+                <div class="project-visual" aria-hidden="true">
+                  <svg viewBox="0 0 480 300" class="illus">
+                    <rect x="38" y="34" width="404" height="232" rx="16" fill="#0a140e" stroke="#a3e635" stroke-opacity=".35"/>
+                    <rect x="38" y="34" width="404" height="42" rx="16" fill="#a3e635" fill-opacity=".12"/>
+                    <circle cx="60" cy="55" r="5" fill="#a3e635" fill-opacity=".7"/>
+                    <circle cx="78" cy="55" r="5" fill="#a3e635" fill-opacity=".45"/>
+                    <rect x="66" y="100" width="124" height="136" rx="10" fill="#102019" stroke="#a3e635" stroke-opacity=".3"/>
+                    <circle cx="128" cy="138" r="20" fill="#a3e635" fill-opacity=".14" stroke="#a3e635" stroke-opacity=".55"/>
+                    <path d="M119 138h18m-9-9v18" stroke="#a3e635" stroke-width="3" stroke-linecap="round"/>
+                    <rect x="90" y="172" width="76" height="8" rx="4" fill="#a3e635" fill-opacity=".55"/>
+                    <rect x="98" y="190" width="60" height="7" rx="3.5" fill="#93a69a" fill-opacity=".4"/>
+                    <rect x="218" y="100" width="198" height="42" rx="8" fill="#102019" stroke="#a3e635" stroke-opacity=".25"/>
+                    <rect x="236" y="116" width="82" height="9" rx="4.5" fill="#93a69a" fill-opacity=".5"/>
+                    <rect x="350" y="109" width="48" height="24" rx="7" fill="#a3e635" fill-opacity=".16" stroke="#a3e635" stroke-opacity=".4"/>
+                    <text x="374" y="125" font-size="10" fill="#a3e635" text-anchor="middle" font-family="sans-serif" font-weight="700">EDIT</text>
+                    <rect x="218" y="154" width="198" height="42" rx="8" fill="#102019" stroke="#a3e635" stroke-opacity=".25"/>
+                    <rect x="236" y="170" width="96" height="9" rx="4.5" fill="#93a69a" fill-opacity=".5"/>
+                    <rect x="350" y="163" width="48" height="24" rx="7" fill="#a3e635" fill-opacity=".16" stroke="#a3e635" stroke-opacity=".4"/>
+                    <text x="374" y="179" font-size="10" fill="#a3e635" text-anchor="middle" font-family="sans-serif" font-weight="700">VIEW</text>
+                    <rect x="218" y="208" width="198" height="28" rx="8" fill="#a3e635" fill-opacity=".12"/>
+                    <text x="317" y="227" font-size="12" fill="#a3e635" text-anchor="middle" font-family="sans-serif" font-weight="700">MANAGE POSTS</text>
+                  </svg>
+                </div>
+                <div class="project-body">
+                  <p class="project-index">04</p>
+                  <h3 class="project-title">PHP CRUD App with Authentication</h3>
+                  <ul class="project-points">
+                    <li>Created a post-management app with create, view, edit, and delete workflows.</li>
+                    <li>Added registration, login, and an authenticated admin dashboard.</li>
+                    <li>Connected the application to MySQL with a responsive Bootstrap interface.</li>
+                  </ul>
+                  <ul class="tags" aria-label="Technologies used">
+                    <li>PHP</li><li>MySQL</li><li>Bootstrap</li><li>JavaScript</li>
+                  </ul>
+                  <div class="project-links" data-links></div>
+                </div>
+              </article>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section section-alt" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Internship Experience</p>
+          <h2 id="exp-title" class="section-title">Hands-on <span class="accent">experience</span></h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="card exp-card">
+              <div class="exp-head">
+                <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg></div>
+                <div>
+                  <h3>SQL Intern</h3>
+                  <p class="company">Schmersal</p>
+                </div>
+              </div>
+              <ul class="bullets">
+                <li>Worked on relational database management and SQL-based data analysis.</li>
+                <li>Developed complex SQL queries for efficient data retrieval, reporting and database operations.</li>
+              </ul>
+              <div class="cert-link-slot" data-cert="schmersal"></div>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="card exp-card">
+              <div class="exp-head">
+                <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></div>
+                <div>
+                  <h3>Web Development Virtual Intern</h3>
+                  <p class="company">Apex Planet</p>
+                </div>
+              </div>
+              <ul class="bullets">
+                <li>Developed dynamic web applications using PHP and MySQL.</li>
+                <li>Implemented backend functionalities and database connectivity.</li>
+              </ul>
+              <div class="cert-link-slot" data-cert="apexplanet"></div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Publications ===== -->
+    <section class="section" id="publications" aria-labelledby="pub-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Publications</p>
+          <h2 id="pub-title" class="section-title">Conference <span class="accent">participation</span></h2>
+        </header>
+
+        <article class="card pub-card reveal">
+          <div class="card-icon large"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></div>
+          <div>
+            <h3>3rd International Conference on Emerging Trends and Innovations in ICT (ICEI-2026)</h3>
+            <ul class="bullets">
+              <li>Participated in the international conference held at Pune Institute of Computer Technology, Pune.</li>
+              <li>January 9–11, 2026.</li>
+              <li>Associated with IEEE Pune Section and IEEE Computational Intelligence Society.</li>
+            </ul>
+            <div class="cert-link-slot" data-cert="icei"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Certifications ===== -->
+    <section class="section section-alt" id="certifications" aria-labelledby="cert-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Certifications</p>
+          <h2 id="cert-title" class="section-title">Verified <span class="accent">learning</span></h2>
+        </header>
+
+        <div class="cert-grid">
+          <article class="card cert-card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Python for Data Science</h3>
+            <p class="issuer">IBM Developer Skills Network</p>
+          </article>
+          <article class="card cert-card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Machine Learning with Python</h3>
+            <p class="issuer">IBM</p>
+          </article>
+          <article class="card cert-card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Reinforcement Learning</h3>
+            <p class="issuer">Infosys Springboard</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title" class="section-title">Let's <span class="accent">connect</span></h2>
+          <p class="section-sub">Have an opportunity or a project in mind? Send me a message and I'll get back to you.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <ul class="contact-list">
+              <li>
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <div><p class="muted">Email</p><a href="mailto:nallaprudhvi16@gmail.com">nallaprudhvi16@gmail.com</a></div>
+              </li>
+              <li>
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+                <div><p class="muted">Phone</p><a href="tel:+917997532451">+91 7997532451</a></div>
+              </li>
+              <li>
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                <div><p class="muted">Location</p><p>Tiruvuru, Andhra Pradesh</p></div>
+              </li>
+            </ul>
+
+            <ul class="socials" aria-label="Social links">
+              <li><a class="social" href="https://www.linkedin.com/in/prudhvi-nalla-6b0941288" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+              <li><a class="social" href="https://github.com/Nallabobby16" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+              <li><a class="social" href="mailto:nallaprudhvi16@gmail.com" aria-label="Send an email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+            </ul>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required />
+              <p class="error" id="nameError" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+              <p class="error" id="emailError" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+              <p class="error" id="messageError" role="alert"></p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg> Send Message
+            </button>
+            <p class="form-note" id="formNote" aria-live="polite">This opens your email app with the message pre-filled.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Prudhvi Nalla. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
